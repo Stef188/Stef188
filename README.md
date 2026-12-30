@@ -15,6 +15,6 @@ Third-year Robotics & Intelligent Devices student at Maynooth University, workin
 
 **Coursework and projects:** [modules page](https://github.com/Stef188/Academics)
 
-🤝 Open to internships, research placements and competition collaborations.
+🤝 Open to internships, research placements and any collaborations.
 
 [raresstefan.com](https://raresstefan.com) · [LinkedIn](https://www.linkedin.com/in/rares-stefan-mihai-1107551b0)
