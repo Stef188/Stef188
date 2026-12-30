@@ -8,7 +8,7 @@ Third-year Robotics & Intelligent Devices student at Maynooth University, workin
 
 **Highlights** 🏆
 - 3rd place with TORC, IEEE Global Robot Championships, Malta 2026 ([code](https://github.com/Stef188/ieee-robot-arm-2026))
-- 3rd place with team Beep Boop, Intel Challenge, Europe Embodied 2026, Munich
+- 3rd place with team Beep Boop, Intel Challenge, Europe Embodied 2026, Munich ([code](https://github.com/Stef188/franka-peg-detection))
 - [model-graph-viewer](https://github.com/Stef188/model-graph-viewer): draws OpenVINO model graphs
 
 🛠️ **Tools:** Python, C/C++, PyTorch, LeRobot, ROS 2, MATLAB/Simulink, OpenCV
